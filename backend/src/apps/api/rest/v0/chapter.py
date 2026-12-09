@@ -11,11 +11,15 @@ from ninja.pagination import RouterPaginated
 from ninja.responses import Response
 
 from apps.api.decorators.cache import cache_response
-from apps.api.rest.v0.common import TIMESTAMP_ORDERING, Leader, LocationFilter, ValidationErrorSchema
+from apps.api.rest.v0.common import (
+    TIMESTAMP_ORDERING,
+    Leader,
+    LocationFilter,
+    ValidationErrorSchema,
+)
 from apps.owasp.models.chapter import Chapter as ChapterModel
 
 router = RouterPaginated(tags=["Chapters"])
-
 
 
 class ChapterBase(Schema):
