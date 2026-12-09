@@ -11,7 +11,6 @@ from pydantic import AfterValidator
 from apps.owasp.models.board_meeting_action import BoardMeetingAction
 from apps.owasp.models.entity_member import EntityMember
 
-
 TIMESTAMP_ORDERING = {
     "created_at": Coalesce("created_at", "nest_created_at"),
     "-created_at": Coalesce("created_at", "nest_created_at").desc(),
